@@ -1,0 +1,32 @@
+{
+  "to": "Vale & Bina",
+  "from": "Leo",
+  "title": "Ein Abend im Blutenburg-Theater",
+  "message": "Ich bin ein Gutschein für eine gemeinsamen Abend im Krimitheater, aber wann? Ihr wählt die Termine, die euch passen, und entscheidet dann, was euch besser gefällt.",
+  "couponNote": "Leos Weihnachtsgeschenk",
+  "replyTo": "",
+  "mailSubject": "Unser Weihnachtsgutschein",
+  "language": "de-DE",
+  "events": [
+    {
+      "id": "mausefalle",
+      "title": "Die Mausefalle",
+      "category": "Krimi-Theater",
+      "venue": "Blutenburg-Theater",
+      "address": "Blutenburgstraße 35, 80636 München",
+      "image": "images/blutenburg.png",
+      "dates": ["2027-01-13", "2027-01-27", "2027-02-02", "2027-02-03", "2027-02-09", "2027-02-10"],
+      "url": "https://www.blutenburg-theater.de/willkommen/aktuelle-inszenierung.html"
+    },
+    {
+      "id": "nicht-solange",
+      "title": "Nicht solange ich tot bin",
+      "category": "Krimi-Theater",
+      "venue": "Blutenburg-Theater",
+      "address": "Blutenburgstraße 35, 80636 München",
+      "image": "images/blutenburg.png",
+      "dates": ["2027-02-26", "2027-02-28", "2027-03-02", "2027-03-03", "2027-03-04"],
+      "url": "https://www.blutenburg-theater.de/willkommen/aktuelle-inszenierung.html"
+    }
+  ]
+}
