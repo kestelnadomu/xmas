@@ -1,0 +1,141 @@
+{
+  "to": "Vera",
+  "from": "Leo",
+  "title": "Ein Abend, ganz nach deiner Wahl",
+  "message": "Ich bin ein Gutschein für eine gemeinsame Unternehmung in Dresden, aber welche? Du wählst die Termine, die dir passen, und entscheidest dann, was dir besser gefällt.",
+  "couponNote": "Leos Weihnachtsgeschenk",
+  "replyTo": "",
+  "mailSubject": "Mein Weihnachtsgutschein",
+  "language": "de-DE",
+  "events": [
+    {
+      "id": "florian-paul",
+      "title": "Florian Paul & die Kapelle der letzten Hoffnung",
+      "category": "Chanson",
+      "venue": "Blauer Salon",
+      "address": "Bautzner Landstraße 7, 01324 Dresden",
+      "image": "images/florian-paul.jpg",
+      "dates": ["2027-03-05"],
+      "url": "https://www.songkick.com/de/concerts/43544921-florian-paul-and-die-kapelle-der-letzten-hoffnung-at-blauer-salon"
+    },
+    {
+      "id": "ebow",
+      "title": "Ebow",
+      "category": "Rap",
+      "venue": "Scheune",
+      "address": "Alaunstraße 36 - 40, 01099 Dresden",
+      "image": "images/ebow.jpg",
+      "dates": ["2027-03-20"],
+      "url": "https://www.songkick.com/de/concerts/43539161-ebow-at-scheune"
+    },
+    {
+      "id": "team-scheisse",
+      "title": "Team Scheisse",
+      "category": "Punk",
+      "venue": "Alter Schlachthof",
+      "address": "Gothaer Str. 11 / Ecke Leipziger Str., 01097 Dresden",
+      "image": "images/team-scheisse.jpg",
+      "dates": ["2027-04-07"],
+      "url": "https://www.songkick.com/de/concerts/43204396-team-scheisse-at-alter-schlachthof"
+    },
+    {
+      "id": "moop-mama",
+      "title": "Moop Mama",
+      "category": "Brass & Hip-Hop",
+      "venue": "Scheune",
+      "address": "Alaunstraße 36 - 40, 01099 Dresden",
+      "image": "images/moop-mama.jpg",
+      "dates": ["2027-04-14T20:00"],
+      "url": "https://www.songkick.com/de/concerts/43475937-moop-mama-at-scheune"
+    },
+    {
+      "id": "dreiviertelblut",
+      "title": "Dreiviertelblut",
+      "category": "Folk",
+      "venue": "Filmtheater Schauburg",
+      "address": "Königsbrücker Strasse 55, 01099 Dresden",
+      "image": "images/dreiviertelblut.jpg",
+      "dates": ["2027-04-21"],
+      "url": "https://www.songkick.com/de/concerts/43114921-dreiviertelblut-at-filmtheater-schauburg"
+    },
+    {
+      "id": "eagle-eye-cherry",
+      "title": "Eagle-Eye Cherry",
+      "category": "Rock & Pop",
+      "venue": "Scheune",
+      "address": "Alaunstraße 36 - 40, 01099 Dresden",
+      "image": "images/eagle-eye-cherry.jpg",
+      "dates": ["2027-04-23"],
+      "url": "https://www.songkick.com/de/concerts/43308625-eagleeye-cherry-at-scheune"
+    },
+    {
+      "id": "buntspecht",
+      "title": "Buntspecht",
+      "category": "Indie",
+      "venue": "Alter Schlachthof",
+      "address": "Gothaer Str. 11 / Ecke Leipziger Str., 01097 Dresden",
+      "image": "images/buntspecht.jpg",
+      "dates": ["2027-04-28"],
+      "url": "https://www.songkick.com/de/concerts/43396812-buntspecht-at-alter-schlachthof"
+    },
+    {
+      "id": "tiavo",
+      "title": "Tiavo",
+      "venue": "Scheune",
+      "address": "Alaunstraße 36 - 40, 01099 Dresden",
+      "image": "images/tiavo.jpg",
+      "dates": ["2027-04-30"],
+      "url": "https://www.songkick.com/de/concerts/43496978-tiavo-at-scheune"
+    },
+    {
+      "id": "dota",
+      "title": "Dota",
+      "category": "Liedermacherin",
+      "venue": "Schauspielhaus",
+      "address": "Theaterstraße 2, 01067 Dresden",
+      "image": "images/dota.jpg",
+      "dates": ["2027-05-04"],
+      "url": "https://www.songkick.com/de/concerts/43557694-dota-at-schauspielhaus"
+    },
+    {
+      "id": "samy-deluxe",
+      "title": "Samy Deluxe",
+      "category": "Hip-Hop",
+      "venue": "Reithalle, Straße E",
+      "address": "Werner-Hartmann-Straße 2, 01099 Dresden",
+      "image": "images/samy-deluxe.jpg",
+      "dates": ["2027-05-05T20:00"],
+      "url": "https://www.songkick.com/de/concerts/43511535-samy-deluxe-at-reithalle-strasse-e"
+    },
+    {
+      "id": "wanda",
+      "title": "Wanda",
+      "category": "Austropop",
+      "venue": "Freilichtbühne Großer Garten",
+      "address": "Karcherallee, 01287 Dresden",
+      "image": "images/wanda.jpg",
+      "dates": ["2027-06-11"],
+      "url": "https://www.songkick.com/de/concerts/43511172-wanda-at-freilichtbuhne-grosser-garten"
+    },
+    {
+      "id": "kingfishr",
+      "title": "Kingfishr",
+      "category": "Folk-Rock",
+      "venue": "Konzertplatz Weißer Hirsch",
+      "address": "Stechgrundstrasse, 01324 Dresden",
+      "image": "images/kingfishr.jpg",
+      "dates": ["2027-07-17"],
+      "url": "https://www.songkick.com/de/concerts/43504742-kingfishr-at-konzertplatz-weisser-hirsch"
+    },
+    {
+      "id": "fanfare-ciocarlia",
+      "title": "Fanfare Ciocărlia",
+      "category": "Balkan Brass",
+      "venue": "Parkhotel Ballsaal",
+      "address": "Bautzner Landstraße 7, 01324 Dresden",
+      "image": "images/fanfare-ciocarlia.jpg",
+      "dates": ["2027-10-12"],
+      "url": "https://www.songkick.com/de/concerts/43493478-fanfare-ciocarlia-at-parkhotel-ballsaal"
+    }
+  ]
+}

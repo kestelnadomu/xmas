@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ich bin eine Geschenkverpackung!</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <!-- 0 · Coupon code -->
+    <section id="code" class="screen">
+      <p class="kicker">Weihnachtsgutschein</p>
+      <h1 tabindex="-1">Dein Code, bitte</h1>
+      <p class="lead">Gib den Code ein, den du bekommen hast.</p>
+      <form id="code-form" class="code-form" novalidate>
+        <label for="code-input" class="visually-hidden">Gutscheincode</label>
+        <input id="code-input" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" maxlength="40">
+        <button class="btn" type="submit">Einlösen</button>
+      </form>
+      <p id="code-error" class="error" role="alert"></p>
+    </section>
+
+    <!-- 1 · The wrapping -->
+    <section id="wrap" class="screen">
+      <button id="gift" class="gift" type="button" aria-label="Geschenk auspacken" disabled>
+        <span class="lid"><span class="bow"><i></i><i></i></span></span>
+        <span class="box"></span>
+      </button>
+      <p class="to"><span class="kicker">Für</span> <span id="to-name" class="name">dich</span></p>
+      <p id="hint" class="hint">Zum Auspacken klicken</p>
+      <button id="change-code" class="link" type="button">Anderen Code eingeben</button>
+    </section>
+
+    <!-- 2 · The message -->
+    <section id="intro" class="screen">
+      <p class="kicker">Frohe Weihnachten</p>
+      <h1 id="intro-title" tabindex="-1"></h1>
+      <div class="ornament" aria-hidden="true"></div>
+      <p id="intro-message" class="lead"></p>
+      <p id="intro-from" class="signature"></p>
+      <button id="start" class="btn" type="button">Auspacken!11!Elf!1!</button>
+    </section>
+
+    <!-- 3 · Pick possible dates -->
+    <section id="dates" class="screen">
+      <p class="kicker">Schritt 1</p>
+      <h2 tabindex="-1">Wann hast du Zeit?</h2>
+      <p class="lead">Wähle alle Termine aus, die für dich passen könnten.</p>
+      <div id="date-list" class="date-list"></div>
+      <p id="dates-summary" class="summary" aria-live="polite"></p>
+      <button id="dates-next" class="btn" type="button" disabled>Weiter</button>
+      <button id="dates-none" class="link" type="button">Keiner davon passt :(</button>
+    </section>
+
+    <!-- 4 · Head-to-head -->
+    <section id="duel" class="screen">
+      <p class="kicker">Schritt 2: <span id="round"></span></p>
+      <h2 tabindex="-1">Worauf hast du mehr Lust?</h2>
+      <div id="arena" class="arena">
+        <div id="slot-0" class="slot"></div>
+        <span class="vs" aria-hidden="true">oder</span>
+        <div id="slot-1" class="slot"></div>
+      </div>
+      <p class="hint">Tippe auf eine Karte</p>
+    </section>
+
+    <!-- 5 · The coupon -->
+    <section id="result" class="screen">
+      <div id="coupon" class="coupon">
+        <p class="kicker">Gutschein</p>
+        <h2 id="r-title" tabindex="-1"></h2>
+        <p id="r-venue" class="venue"></p>
+        <div class="ornament" aria-hidden="true"></div>
+        <div id="r-dates" class="r-dates"></div>
+        <p id="r-note" class="note"></p>
+        <p id="r-from" class="signature"></p>
+      </div>
+      <div class="actions">
+        <a id="r-ics" class="btn" hidden>In den Kalender</a>
+        <a id="r-mail" class="btn" hidden>Meine Wahl senden</a>
+        <button id="r-print" class="btn" type="button">Drucken</button>
+      </div>
+      <button id="r-restart" class="link" type="button">Von vorn beginnen</button>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

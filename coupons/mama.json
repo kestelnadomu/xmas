@@ -1,0 +1,32 @@
+{
+  "to": "Mama",
+  "from": "Leo",
+  "title": "Ein Brunch, ganz nach deiner Wahl",
+  "message": "Ich bin ein Gutschein für eine gemeinsames Brunch im Bergson Kunstkraftwerk, aber wann? Du wählst die Termine, die dir passen, und entscheidest dann, was dir besser gefällt (Es gibt Zusatzprogramm).",
+  "couponNote": "Leos Weihnachtsgeschenk",
+  "replyTo": "",
+  "mailSubject": "Mein Weihnachtsgutschein",
+  "language": "de-DE",
+  "events": [
+    {
+      "id": "brunch-gallerie",
+      "title": "Brunch im Bergson + Gallerieführung",
+      "category": "Brunch",
+      "venue": "Bergson Kunstkraftwerk",
+      "address": "Am Bergson Kunstkraftwerk 2, 81245 München",
+      "image": "images/brunch.png",
+      "dates": ["2027-01-17"],
+      "url": "https://bergson.com/event/bergson-gallery-17-januar-2027"
+    },
+    {
+      "id": "brunch",
+      "title": "Brunch im Bergson",
+      "category": "Brunch",
+      "venue": "Bergson Kunstkraftwerk",
+      "address": "Am Bergson Kunstkraftwerk 2, 81245 München",
+      "image": "images/brunch.png",
+      "dates": ["2027-01-31", "2027-02-28"],
+      "url": "https://bergson.com/event/bergson-gallery-17-januar-2027"
+    }
+  ]
+}

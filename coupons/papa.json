@@ -1,0 +1,32 @@
+{
+  "to": "Papa",
+  "from": "Leo",
+  "title": "Ein Abend, fast nach deiner Wahl",
+  "message": "Ich bin ein Gutschein für einen gemeinsamen Abend in der Unterfahrt? Du wählst die Termine, die dir passen, und entscheidest dann, was dir besser gefällt.",
+  "couponNote": "Leos Weihnachtsgeschenk",
+  "replyTo": "",
+  "mailSubject": "Mein Weihnachtsgutschein",
+  "language": "de-DE",
+  "events": [
+    {
+      "id": "jam-session",
+      "title": "Jam Session",
+      "category": "Jazz",
+      "venue": "Unterfahrt",
+      "address": "Einsteinstraße 42, 81675 München",
+      "image": "images/unterfahrt.png",
+      "dates": ["2027-01-10"],
+      "url": "https://www.unterfahrt.de/programm-detail.php?dateID=11022#ticketform"
+    },
+    {
+      "id": "django",
+      "title": "Joyeux Anniversaire, Django!",
+      "category": "Jazz",
+      "venue": "Unterfahrt",
+      "address": "Einsteinstraße 42, 81675 München",
+      "image": "images/unterfahrt.png",
+      "dates": ["2027-01-23"],
+      "url": "https://www.unterfahrt.de/programm-detail.php?dateID=16668#ticketform"
+    }
+  ]
+}
