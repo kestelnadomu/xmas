@@ -14,9 +14,9 @@ The code and their choice are kept in the browser, so opening the page again ski
 ## Coupons and codes
 
 Each coupon is one JSON file in `coupons/`, and its file name is the code:
-`coupons/VERA-UE3XV7.json` opens with the code `VERA-UE3XV7`.
+`coupons/mama.json` opens with the code `mama`.
 
-- Codes may contain letters, digits and `-`. Name the file in capitals; whatever the person types is turned into capitals and spaces are dropped.
+- Codes may contain letters, digits and `-`. Name the file in lowercase: whatever the person types is turned into lowercase and spaces are dropped, so `MAMA` and `Mama` work too. Web hosts treat `MAMA.json` and `mama.json` as different files (your Mac doesn't), so an uppercase file name works locally but not online.
 - To add a coupon, copy an existing file, rename it to the new code and edit it.
 - To change a code, rename the file.
 - There is no list of codes anywhere, so nobody can look up other people's codes. Use codes that are hard to guess (not just a name).

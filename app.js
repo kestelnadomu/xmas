@@ -64,12 +64,13 @@ function show(id) {
 
 /* ---------- start ---------- */
 
-// a code is the name of its file in coupons/, e.g. VERA-UE3XV7 → coupons/VERA-UE3XV7.json
-const normalizeCode = (s) => s.trim().toUpperCase().replace(/\s+/g, '');
+// a code is the name of its file in coupons/, e.g. "Mama" → coupons/mama.json
+// (lowercase, because most web hosts treat MAMA.json and mama.json as different files)
+const normalizeCode = (s) => s.trim().toLowerCase().replace(/\s+/g, '');
 
 // resolves to the coupon config, or null if there is no file for this code
 async function fetchCoupon(code) {
-  if (!/^[A-Z0-9-]{1,40}$/.test(code)) return null;
+  if (!/^[a-z0-9-]{1,40}$/.test(code)) return null;
   const res = await fetch(`coupons/${code}.json`, { cache: 'no-store' });
   if (res.status === 404) return null;
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
